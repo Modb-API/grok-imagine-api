@@ -4,7 +4,7 @@
 
 比较 Grok Imagine 图片、视频及 Lite 的输出规格，生成请求并用任务 ID 查询进度和下载结果。
 
-[打开工具](https://modb-api.github.io/grok-imagine-api/) · [模型选型手册](https://github.com/Modb-API/ai-model-guide) · [ModbAPI 模型与价格](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=grok-imagine-api&utm_content=readme)
+[打开工具](https://kit.modbapi.com/grok-imagine-api/) · [模型选型手册](https://github.com/Modb-API/ai-model-guide) · [ModbAPI 模型与价格](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=grok-imagine-api&utm_content=readme)
 
 下载仓库后直接打开 `index.html` 即可离线使用。全部计算在浏览器本地完成，支持复制或下载结果。无需安装依赖，页面不收集密钥。
 
@@ -32,4 +32,4 @@
 
 记录请求参数和成片实际宽高，再对照同一时间点的文字边缘与运动细节。
 
-[Grok Imagine Video 1.5 与 Lite：1080p 怎么看？](https://modb-api.github.io/ai-model-guide/guide-grok-hd.html) · [grok-imagine-video-1.5](https://modb-api.github.io/ai-model-guide/grok-imagine-video-1.5.html) · [grok-imagine-video-1.5-lite](https://modb-api.github.io/ai-model-guide/grok-imagine-video-1.5-lite.html) · [Seedance API · 分镜工作台](https://modb-api.github.io/seedance-api/) · [Nano Banana API · 构图实验室](https://modb-api.github.io/nano-banana-api/)
+[Grok Imagine Video 1.5 与 Lite：1080p 怎么看？](https://guide.modbapi.com/guide-grok-hd.html) · [grok-imagine-video-1.5](https://guide.modbapi.com/grok-imagine-video-1.5.html) · [grok-imagine-video-1.5-lite](https://guide.modbapi.com/grok-imagine-video-1.5-lite.html) · [Seedance API · 分镜工作台](https://kit.modbapi.com/seedance-api/) · [Nano Banana API · 构图实验室](https://kit.modbapi.com/nano-banana-api/)
