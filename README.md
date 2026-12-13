@@ -1,5 +1,7 @@
 # Grok Imagine · 图片与视频 API
 
+[English](README.en.md)
+
 比较 Grok Imagine 图片、视频及 Lite 的输出规格，生成请求并用任务 ID 查询进度和下载结果。
 
 [打开工具](https://modb-api.github.io/grok-imagine-api/) · [模型选型手册](https://github.com/Modb-API/ai-model-guide) · [ModbAPI 模型与价格](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=grok-imagine-api&utm_content=readme)
@@ -25,3 +27,9 @@
 [Grok 图片](https://help.modbapi.com/image/grok-imagine/images/) · [Grok 视频](https://help.modbapi.com/image/grok-imagine/videos/)
 
 模型与协议按 2026-12-13 的公开目录整理，实际权限以当前分组为准。反馈问题时请附上输入条件和预期结果，移除个人数据与密钥。
+
+## 怎样判断视频清晰度？
+
+记录请求参数和成片实际宽高，再对照同一时间点的文字边缘与运动细节。
+
+[Grok Imagine Video 1.5 与 Lite：1080p 怎么看？](https://modb-api.github.io/ai-model-guide/guide-grok-hd.html) · [grok-imagine-video-1.5](https://modb-api.github.io/ai-model-guide/grok-imagine-video-1.5.html) · [grok-imagine-video-1.5-lite](https://modb-api.github.io/ai-model-guide/grok-imagine-video-1.5-lite.html) · [Seedance API · 分镜工作台](https://modb-api.github.io/seedance-api/) · [Nano Banana API · 构图实验室](https://modb-api.github.io/nano-banana-api/)

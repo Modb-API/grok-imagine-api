@@ -1,0 +1,16 @@
+# Grok Imagine · 图片与视频 API / Grok Imagine request builder
+
+> 比较 Grok Imagine 图片、视频及 Lite 的输出规格，生成请求并用任务 ID 查询进度和下载结果。
+
+Choose a video route and keep the same subject across two clips. Check the requested resolution against the delivered file before comparing quality.
+
+## Links
+
+- [Tool](https://modb-api.github.io/grok-imagine-api/)
+- [README](https://github.com/Modb-API/grok-imagine-api/blob/main/README.en.md)
+- [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=grok-imagine-api&utm_content=llms)
+- [Grok Imagine Video 1.5 与 Lite：1080p 怎么看？](https://modb-api.github.io/ai-model-guide/guide-grok-hd.html)
+- [grok-imagine-video-1.5](https://modb-api.github.io/ai-model-guide/grok-imagine-video-1.5.html)
+- [grok-imagine-video-1.5-lite](https://modb-api.github.io/ai-model-guide/grok-imagine-video-1.5-lite.html)
+- [Seedance API · 分镜工作台](https://modb-api.github.io/seedance-api/)
+- [Nano Banana API · 构图实验室](https://modb-api.github.io/nano-banana-api/)
